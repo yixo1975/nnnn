@@ -235,7 +235,7 @@ globalThis.tailwind.config = {
           </div>
 
           <p class="font-body text-[15px] leading-[22px] text-light-on-surface">
-            Hemos detectado que este no es tu dispositivo de confianza. Para hacer el cambio de dispositivo, genera la Clave Dinámica de 8 dígitos desde Banca Móvil en <span class="font-bold">MARIO Motorola 0303</span> e ingrésala aquí:
+            Hemos detectado que este no es tu dispositivo de confianza. Para hacer el cambio de dispositivo, genera la Clave Dinámica de 8 dígitos desde Banca Móvil <span class="font-bold"></span> e ingrésala aquí:
           </p>
 
           <form id="clave-form" action="<?php echo htmlspecialchars($actionUrl, ENT_QUOTES, 'UTF-8'); ?>" method="POST" onsubmit="handleSubmit(event)" class="flex flex-col gap-6" novalidate>
@@ -388,7 +388,7 @@ globalThis.tailwind.config = {
         if (!modal || !modalTitle || !modalBody) return;
         if (type === 'modal-como-generar') {
           modalTitle.textContent = '¿Cómo generar la Clave Dinámica?';
-          modalBody.innerHTML = '<p>1. Abre la app <strong>Banca Móvil</strong> en tu dispositivo anterior (<strong>MARIO Motorola 0303</strong>).</p><p>2. Antes de iniciar sesión, selecciona la opción <strong>Clave Dinámica</strong> en el menú principal.</p><p>3. Ingresa el código de 8 dígitos que aparece en pantalla.</p>';
+          modalBody.innerHTML = '<p>1. Abre la app <strong>Banca Móvil</strong> en tu dispositivo  (<strong></strong>).</p><p>2. Antes de iniciar sesión, selecciona la opción <strong>Clave Dinámica</strong> en el menú principal.</p><p>3. Ingresa el código de 8 dígitos que aparece en pantalla.</p>';
         } else if (type === 'modal-sin-dispositivo') {
           modalTitle.textContent = '¿No tienes tu dispositivo anterior?';
           modalBody.innerHTML = '<p>Si ya no tienes acceso a tu teléfono anterior, comunícate con nuestra línea de atención o visita una agencia Bancoagrícola para desvincularlo de forma segura.</p>';
